@@ -71,3 +71,5 @@ Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+config.bat
+node_modules
